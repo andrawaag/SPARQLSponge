@@ -26,7 +26,8 @@ body:
         - label: "Wikimedia Commons (https://commons-query.wikimedia.org)"
         - label: "DBpedia SPARQL (https://dbpedia.org/sparql)"
         - label: "UniProt SPARQL (https://sparql.uniprot.org/sparql)"
-        - label: "Wikipathways SPARQL (https://sparql.wikipathways.org)"
+        - label: "WikiPathways SPARQL (https://sparql.wikipathways.org)"
+        - label: "ChEMBL SPARQL (https://chemblmirror.rdf.bigcat-bioinformatics.org/)"
         - label: "Other (please specify below)"
 
   - type: input
